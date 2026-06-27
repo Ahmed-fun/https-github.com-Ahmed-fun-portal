@@ -1,0 +1,6 @@
+{
+  "name": "SLNA Executive Portal",
+  "description": "Executive Command & Approval Portal for the Somaliland National Armed Forces. Features multi-role dashboards, mock WebAuthn authentication, secure document vault, and two-man command handovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
